@@ -1,0 +1,12 @@
+body {
+    background-color: #acc0c3;
+    color: #323448;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+a {
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 4px;
+    color: #314732;
+    font-weight: 600;
+}
